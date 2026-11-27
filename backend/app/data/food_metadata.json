@@ -1,0 +1,2638 @@
+{
+ "apple_pie": {
+  "display_name": "Apple Pie",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "apple",
+   "pastry",
+   "cinnamon",
+   "butter"
+  ],
+  "description": "A double-crust pastry filled with spiced, sweetened apples.",
+  "related": [
+   "cheesecake",
+   "carrot_cake",
+   "bread_pudding",
+   "strawberry_shortcake"
+  ],
+  "classifiable": true
+ },
+ "baby_back_ribs": {
+  "display_name": "Baby Back Ribs",
+  "cuisine": "American",
+  "category": "grilled_meat",
+  "role": "main",
+  "ingredients": [
+   "pork",
+   "barbecue sauce",
+   "spices"
+  ],
+  "description": "Slow-cooked pork ribs from the loin, usually glazed with barbecue sauce.",
+  "related": [
+   "pulled_pork_sandwich",
+   "pork_chop",
+   "prime_rib",
+   "steak"
+  ],
+  "classifiable": true
+ },
+ "baklava": {
+  "display_name": "Baklava",
+  "cuisine": "Middle Eastern",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "phyllo",
+   "nuts",
+   "honey syrup",
+   "butter"
+  ],
+  "description": "Layered phyllo pastry with chopped nuts, soaked in honey or sugar syrup.",
+  "related": [
+   "jalebi",
+   "gulab_jamun",
+   "cannoli",
+   "churros"
+  ],
+  "classifiable": true
+ },
+ "beef_carpaccio": {
+  "display_name": "Beef Carpaccio",
+  "cuisine": "Italian",
+  "category": "raw_meat",
+  "role": "starter",
+  "ingredients": [
+   "raw beef",
+   "olive oil",
+   "parmesan",
+   "arugula"
+  ],
+  "description": "Paper-thin slices of raw beef dressed with oil, lemon and cheese.",
+  "related": [
+   "beef_tartare",
+   "tuna_tartare",
+   "sashimi"
+  ],
+  "classifiable": true
+ },
+ "beef_tartare": {
+  "display_name": "Beef Tartare",
+  "cuisine": "French",
+  "category": "raw_meat",
+  "role": "starter",
+  "ingredients": [
+   "raw beef",
+   "egg yolk",
+   "capers",
+   "shallot"
+  ],
+  "description": "Finely chopped raw beef seasoned with capers, shallot and egg yolk.",
+  "related": [
+   "beef_carpaccio",
+   "tuna_tartare",
+   "steak"
+  ],
+  "classifiable": true
+ },
+ "beet_salad": {
+  "display_name": "Beet Salad",
+  "cuisine": "Mediterranean",
+  "category": "salad",
+  "role": "salad",
+  "ingredients": [
+   "beetroot",
+   "goat cheese",
+   "walnuts",
+   "greens"
+  ],
+  "description": "Roasted or boiled beetroot, typically paired with cheese, nuts and greens.",
+  "related": [
+   "greek_salad",
+   "caprese_salad",
+   "caesar_salad",
+   "seaweed_salad"
+  ],
+  "classifiable": true
+ },
+ "beignets": {
+  "display_name": "Beignets",
+  "cuisine": "French",
+  "category": "fried_dough",
+  "role": "dessert",
+  "ingredients": [
+   "dough",
+   "powdered sugar",
+   "oil"
+  ],
+  "description": "Square fried dough pastries dusted generously with powdered sugar.",
+  "related": [
+   "donuts",
+   "churros",
+   "jalebi",
+   "pancakes"
+  ],
+  "classifiable": true
+ },
+ "bibimbap": {
+  "display_name": "Bibimbap",
+  "cuisine": "Korean",
+  "category": "rice_dish",
+  "role": "main",
+  "ingredients": [
+   "rice",
+   "vegetables",
+   "egg",
+   "gochujang"
+  ],
+  "description": "Korean rice bowl topped with seasoned vegetables, egg and chili paste.",
+  "related": [
+   "fried_rice",
+   "paella",
+   "chicken_biryani",
+   "sushi"
+  ],
+  "classifiable": true
+ },
+ "bread_pudding": {
+  "display_name": "Bread Pudding",
+  "cuisine": "British",
+  "category": "custard_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "bread",
+   "milk",
+   "eggs",
+   "sugar"
+  ],
+  "description": "Baked dessert of bread soaked in sweet custard.",
+  "related": [
+   "creme_brulee",
+   "apple_pie",
+   "french_toast",
+   "kheer"
+  ],
+  "classifiable": true
+ },
+ "breakfast_burrito": {
+  "display_name": "Breakfast Burrito",
+  "cuisine": "Mexican",
+  "category": "mexican",
+  "role": "breakfast",
+  "ingredients": [
+   "tortilla",
+   "eggs",
+   "cheese",
+   "potato"
+  ],
+  "description": "A flour tortilla rolled around scrambled eggs, cheese and fillings.",
+  "related": [
+   "huevos_rancheros",
+   "tacos",
+   "chicken_quesadilla",
+   "omelette"
+  ],
+  "classifiable": true
+ },
+ "bruschetta": {
+  "display_name": "Bruschetta",
+  "cuisine": "Italian",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "bread",
+   "tomato",
+   "basil",
+   "olive oil"
+  ],
+  "description": "Grilled bread topped with fresh tomato, garlic and basil.",
+  "related": [
+   "garlic_bread",
+   "caprese_salad",
+   "hummus",
+   "guacamole"
+  ],
+  "classifiable": true
+ },
+ "caesar_salad": {
+  "display_name": "Caesar Salad",
+  "cuisine": "American",
+  "category": "salad",
+  "role": "salad",
+  "ingredients": [
+   "romaine",
+   "croutons",
+   "parmesan",
+   "dressing"
+  ],
+  "description": "Romaine lettuce with croutons, parmesan and a creamy anchovy dressing.",
+  "related": [
+   "greek_salad",
+   "caprese_salad",
+   "beet_salad",
+   "club_sandwich"
+  ],
+  "classifiable": true
+ },
+ "cannoli": {
+  "display_name": "Cannoli",
+  "cuisine": "Italian",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "pastry shell",
+   "ricotta",
+   "sugar"
+  ],
+  "description": "Crisp fried pastry tubes filled with sweet ricotta cream.",
+  "related": [
+   "tiramisu",
+   "churros",
+   "baklava",
+   "cheesecake"
+  ],
+  "classifiable": true
+ },
+ "caprese_salad": {
+  "display_name": "Caprese Salad",
+  "cuisine": "Italian",
+  "category": "salad",
+  "role": "salad",
+  "ingredients": [
+   "mozzarella",
+   "tomato",
+   "basil",
+   "olive oil"
+  ],
+  "description": "Sliced tomato and fresh mozzarella with basil and olive oil.",
+  "related": [
+   "greek_salad",
+   "bruschetta",
+   "beet_salad",
+   "caesar_salad"
+  ],
+  "classifiable": true
+ },
+ "carrot_cake": {
+  "display_name": "Carrot Cake",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "carrot",
+   "flour",
+   "walnuts",
+   "cream cheese"
+  ],
+  "description": "Spiced cake made with grated carrot, often finished with cream cheese frosting.",
+  "related": [
+   "red_velvet_cake",
+   "chocolate_cake",
+   "cheesecake",
+   "cup_cakes"
+  ],
+  "classifiable": true
+ },
+ "ceviche": {
+  "display_name": "Ceviche",
+  "cuisine": "Peruvian",
+  "category": "raw_seafood",
+  "role": "starter",
+  "ingredients": [
+   "raw fish",
+   "lime",
+   "onion",
+   "chili"
+  ],
+  "description": "Raw fish cured in citrus juice with onion, chili and herbs.",
+  "related": [
+   "tuna_tartare",
+   "sashimi",
+   "oysters",
+   "scallops"
+  ],
+  "classifiable": true
+ },
+ "cheesecake": {
+  "display_name": "Cheesecake",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "cream cheese",
+   "biscuit base",
+   "eggs",
+   "sugar"
+  ],
+  "description": "A rich, creamy dessert on a crumb base.",
+  "related": [
+   "tiramisu",
+   "creme_brulee",
+   "carrot_cake",
+   "panna_cotta"
+  ],
+  "classifiable": true
+ },
+ "cheese_plate": {
+  "display_name": "Cheese Plate",
+  "cuisine": "French",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "assorted cheese",
+   "fruit",
+   "nuts",
+   "crackers"
+  ],
+  "description": "An assortment of cheeses served with fruit, nuts and crackers.",
+  "related": [
+   "foie_gras",
+   "bruschetta",
+   "hummus",
+   "caprese_salad"
+  ],
+  "classifiable": true
+ },
+ "chicken_curry": {
+  "display_name": "Chicken Curry",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "chicken",
+   "onion",
+   "tomato",
+   "spices"
+  ],
+  "description": "Chicken simmered in a spiced onion-tomato gravy.",
+  "related": [
+   "butter_chicken",
+   "chicken_biryani",
+   "tandoori_chicken",
+   "dal_tadka",
+   "paneer_butter_masala"
+  ],
+  "classifiable": true
+ },
+ "chicken_quesadilla": {
+  "display_name": "Chicken Quesadilla",
+  "cuisine": "Mexican",
+  "category": "mexican",
+  "role": "main",
+  "ingredients": [
+   "tortilla",
+   "chicken",
+   "cheese"
+  ],
+  "description": "A folded, griddled tortilla filled with chicken and melted cheese.",
+  "related": [
+   "tacos",
+   "nachos",
+   "breakfast_burrito",
+   "grilled_cheese_sandwich"
+  ],
+  "classifiable": true
+ },
+ "chicken_wings": {
+  "display_name": "Chicken Wings",
+  "cuisine": "American",
+  "category": "fried_snack",
+  "role": "starter",
+  "ingredients": [
+   "chicken wings",
+   "hot sauce",
+   "butter"
+  ],
+  "description": "Chicken wings fried or baked and tossed in sauce.",
+  "related": [
+   "tandoori_chicken",
+   "onion_rings",
+   "french_fries",
+   "nachos"
+  ],
+  "classifiable": true
+ },
+ "chocolate_cake": {
+  "display_name": "Chocolate Cake",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "flour",
+   "cocoa",
+   "sugar",
+   "eggs"
+  ],
+  "description": "Layered or single sponge cake made with cocoa and chocolate.",
+  "related": [
+   "red_velvet_cake",
+   "cup_cakes",
+   "chocolate_mousse",
+   "carrot_cake"
+  ],
+  "classifiable": true
+ },
+ "chocolate_mousse": {
+  "display_name": "Chocolate Mousse",
+  "cuisine": "French",
+  "category": "custard_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "chocolate",
+   "cream",
+   "eggs"
+  ],
+  "description": "Airy chilled dessert of whipped chocolate, cream and eggs.",
+  "related": [
+   "chocolate_cake",
+   "panna_cotta",
+   "creme_brulee",
+   "tiramisu"
+  ],
+  "classifiable": true
+ },
+ "churros": {
+  "display_name": "Churros",
+  "cuisine": "Spanish",
+  "category": "fried_dough",
+  "role": "dessert",
+  "ingredients": [
+   "dough",
+   "sugar",
+   "cinnamon",
+   "oil"
+  ],
+  "description": "Fried dough sticks rolled in cinnamon sugar.",
+  "related": [
+   "donuts",
+   "beignets",
+   "jalebi",
+   "waffles"
+  ],
+  "classifiable": true
+ },
+ "clam_chowder": {
+  "display_name": "Clam Chowder",
+  "cuisine": "American",
+  "category": "soup",
+  "role": "soup",
+  "ingredients": [
+   "clams",
+   "potato",
+   "cream",
+   "bacon"
+  ],
+  "description": "Thick, creamy soup of clams and potatoes.",
+  "related": [
+   "lobster_bisque",
+   "french_onion_soup",
+   "hot_and_sour_soup",
+   "miso_soup"
+  ],
+  "classifiable": true
+ },
+ "club_sandwich": {
+  "display_name": "Club Sandwich",
+  "cuisine": "American",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "toast",
+   "turkey",
+   "bacon",
+   "lettuce"
+  ],
+  "description": "A triple-layer toasted sandwich with poultry, bacon and salad.",
+  "related": [
+   "grilled_cheese_sandwich",
+   "lobster_roll_sandwich",
+   "hamburger",
+   "croque_madame"
+  ],
+  "classifiable": true
+ },
+ "crab_cakes": {
+  "display_name": "Crab Cakes",
+  "cuisine": "American",
+  "category": "cooked_seafood",
+  "role": "starter",
+  "ingredients": [
+   "crab meat",
+   "breadcrumbs",
+   "egg"
+  ],
+  "description": "Pan-fried patties of crab meat bound with breadcrumbs.",
+  "related": [
+   "fried_calamari",
+   "mussels",
+   "scallops",
+   "fish_and_chips"
+  ],
+  "classifiable": true
+ },
+ "creme_brulee": {
+  "display_name": "Crème Brûlée",
+  "cuisine": "French",
+  "category": "custard_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "cream",
+   "egg yolk",
+   "sugar"
+  ],
+  "description": "Rich vanilla custard topped with a brittle caramelized sugar crust.",
+  "related": [
+   "panna_cotta",
+   "chocolate_mousse",
+   "tiramisu",
+   "bread_pudding"
+  ],
+  "classifiable": true
+ },
+ "croque_madame": {
+  "display_name": "Croque Madame",
+  "cuisine": "French",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "ham",
+   "cheese",
+   "bechamel",
+   "fried egg"
+  ],
+  "description": "A grilled ham-and-cheese sandwich topped with a fried egg.",
+  "related": [
+   "grilled_cheese_sandwich",
+   "club_sandwich",
+   "eggs_benedict",
+   "french_toast"
+  ],
+  "classifiable": true
+ },
+ "cup_cakes": {
+  "display_name": "Cupcakes",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "flour",
+   "butter",
+   "sugar",
+   "frosting"
+  ],
+  "description": "Individual-sized cakes topped with frosting.",
+  "related": [
+   "chocolate_cake",
+   "red_velvet_cake",
+   "macarons",
+   "carrot_cake"
+  ],
+  "classifiable": true
+ },
+ "deviled_eggs": {
+  "display_name": "Deviled Eggs",
+  "cuisine": "American",
+  "category": "egg_dish",
+  "role": "starter",
+  "ingredients": [
+   "boiled egg",
+   "mayonnaise",
+   "mustard"
+  ],
+  "description": "Halved boiled eggs with a seasoned, creamy yolk filling.",
+  "related": [
+   "omelette",
+   "eggs_benedict",
+   "caprese_salad"
+  ],
+  "classifiable": true
+ },
+ "donuts": {
+  "display_name": "Donuts",
+  "cuisine": "American",
+  "category": "fried_dough",
+  "role": "dessert",
+  "ingredients": [
+   "dough",
+   "sugar glaze",
+   "oil"
+  ],
+  "description": "Ring-shaped fried dough, typically glazed or frosted.",
+  "related": [
+   "beignets",
+   "churros",
+   "cup_cakes",
+   "jalebi"
+  ],
+  "classifiable": true
+ },
+ "dumplings": {
+  "display_name": "Dumplings",
+  "cuisine": "Chinese",
+  "category": "dumpling",
+  "role": "starter",
+  "ingredients": [
+   "dough wrapper",
+   "pork",
+   "cabbage",
+   "ginger"
+  ],
+  "description": "Filled dough parcels, steamed, boiled or pan-fried.",
+  "related": [
+   "gyoza",
+   "ravioli",
+   "takoyaki",
+   "spring_rolls"
+  ],
+  "classifiable": true
+ },
+ "edamame": {
+  "display_name": "Edamame",
+  "cuisine": "Japanese",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "young soybeans",
+   "salt"
+  ],
+  "description": "Young soybeans in the pod, boiled or steamed and lightly salted.",
+  "related": [
+   "hummus",
+   "seaweed_salad",
+   "miso_soup",
+   "falafel"
+  ],
+  "classifiable": true
+ },
+ "eggs_benedict": {
+  "display_name": "Eggs Benedict",
+  "cuisine": "American",
+  "category": "egg_dish",
+  "role": "breakfast",
+  "ingredients": [
+   "poached egg",
+   "English muffin",
+   "ham",
+   "hollandaise"
+  ],
+  "description": "Poached eggs on a muffin with ham and hollandaise sauce.",
+  "related": [
+   "croque_madame",
+   "omelette",
+   "huevos_rancheros",
+   "french_toast"
+  ],
+  "classifiable": true
+ },
+ "escargots": {
+  "display_name": "Escargots",
+  "cuisine": "French",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "snails",
+   "garlic",
+   "parsley",
+   "butter"
+  ],
+  "description": "Snails baked in garlic and herb butter.",
+  "related": [
+   "mussels",
+   "oysters",
+   "foie_gras",
+   "scallops"
+  ],
+  "classifiable": true
+ },
+ "falafel": {
+  "display_name": "Falafel",
+  "cuisine": "Middle Eastern",
+  "category": "fried_snack",
+  "role": "snack",
+  "ingredients": [
+   "chickpeas",
+   "herbs",
+   "spices"
+  ],
+  "description": "Deep-fried balls of ground chickpeas and herbs.",
+  "related": [
+   "hummus",
+   "samosa",
+   "medu_vada",
+   "pakora",
+   "aloo_tikki"
+  ],
+  "classifiable": true
+ },
+ "filet_mignon": {
+  "display_name": "Filet Mignon",
+  "cuisine": "French",
+  "category": "grilled_meat",
+  "role": "main",
+  "ingredients": [
+   "beef tenderloin",
+   "butter"
+  ],
+  "description": "A tender, lean cut of beef from the tenderloin.",
+  "related": [
+   "steak",
+   "prime_rib",
+   "pork_chop",
+   "beef_carpaccio"
+  ],
+  "classifiable": true
+ },
+ "fish_and_chips": {
+  "display_name": "Fish and Chips",
+  "cuisine": "British",
+  "category": "cooked_seafood",
+  "role": "main",
+  "ingredients": [
+   "battered fish",
+   "potato",
+   "oil"
+  ],
+  "description": "Battered, fried fish served with thick-cut fried potatoes.",
+  "related": [
+   "fried_calamari",
+   "french_fries",
+   "crab_cakes",
+   "onion_rings"
+  ],
+  "classifiable": true
+ },
+ "foie_gras": {
+  "display_name": "Foie Gras",
+  "cuisine": "French",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "duck or goose liver"
+  ],
+  "description": "A rich delicacy made from the fattened liver of duck or goose.",
+  "related": [
+   "cheese_plate",
+   "escargots",
+   "beef_tartare"
+  ],
+  "classifiable": true
+ },
+ "french_fries": {
+  "display_name": "French Fries",
+  "cuisine": "American",
+  "category": "fried_snack",
+  "role": "side",
+  "ingredients": [
+   "potato",
+   "oil",
+   "salt"
+  ],
+  "description": "Strips of potato deep-fried until crisp.",
+  "related": [
+   "onion_rings",
+   "poutine",
+   "nachos",
+   "samosa"
+  ],
+  "classifiable": true
+ },
+ "french_onion_soup": {
+  "display_name": "French Onion Soup",
+  "cuisine": "French",
+  "category": "soup",
+  "role": "soup",
+  "ingredients": [
+   "onion",
+   "beef broth",
+   "bread",
+   "gruyere"
+  ],
+  "description": "Caramelized onion soup finished with toasted bread and melted cheese.",
+  "related": [
+   "clam_chowder",
+   "lobster_bisque",
+   "hot_and_sour_soup",
+   "miso_soup"
+  ],
+  "classifiable": true
+ },
+ "french_toast": {
+  "display_name": "French Toast",
+  "cuisine": "French",
+  "category": "breakfast_griddle",
+  "role": "breakfast",
+  "ingredients": [
+   "bread",
+   "egg",
+   "milk",
+   "cinnamon"
+  ],
+  "description": "Bread soaked in egg and milk, then pan-fried.",
+  "related": [
+   "pancakes",
+   "waffles",
+   "bread_pudding",
+   "croque_madame"
+  ],
+  "classifiable": true
+ },
+ "fried_calamari": {
+  "display_name": "Fried Calamari",
+  "cuisine": "Italian",
+  "category": "cooked_seafood",
+  "role": "starter",
+  "ingredients": [
+   "squid",
+   "flour",
+   "oil"
+  ],
+  "description": "Squid rings coated and deep-fried until crisp.",
+  "related": [
+   "crab_cakes",
+   "onion_rings",
+   "fish_and_chips",
+   "mussels"
+  ],
+  "classifiable": true
+ },
+ "fried_rice": {
+  "display_name": "Fried Rice",
+  "cuisine": "Chinese",
+  "category": "rice_dish",
+  "role": "main",
+  "ingredients": [
+   "rice",
+   "egg",
+   "vegetables",
+   "soy sauce"
+  ],
+  "description": "Stir-fried rice with egg, vegetables and soy sauce.",
+  "related": [
+   "bibimbap",
+   "paella",
+   "chicken_biryani",
+   "veg_pulao",
+   "pad_thai"
+  ],
+  "classifiable": true
+ },
+ "frozen_yogurt": {
+  "display_name": "Frozen Yogurt",
+  "cuisine": "American",
+  "category": "frozen_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "yogurt",
+   "sugar",
+   "milk"
+  ],
+  "description": "A tangy frozen dessert made from yogurt.",
+  "related": [
+   "ice_cream",
+   "kulfi",
+   "panna_cotta"
+  ],
+  "classifiable": true
+ },
+ "garlic_bread": {
+  "display_name": "Garlic Bread",
+  "cuisine": "Italian",
+  "category": "appetizer",
+  "role": "side",
+  "ingredients": [
+   "bread",
+   "garlic",
+   "butter",
+   "parsley"
+  ],
+  "description": "Bread toasted with garlic butter.",
+  "related": [
+   "bruschetta",
+   "naan",
+   "paratha",
+   "pizza"
+  ],
+  "classifiable": true
+ },
+ "gnocchi": {
+  "display_name": "Gnocchi",
+  "cuisine": "Italian",
+  "category": "pasta",
+  "role": "main",
+  "ingredients": [
+   "potato",
+   "flour",
+   "egg"
+  ],
+  "description": "Soft Italian dumplings made from potato and flour.",
+  "related": [
+   "ravioli",
+   "risotto",
+   "lasagna",
+   "spaghetti_carbonara"
+  ],
+  "classifiable": true
+ },
+ "greek_salad": {
+  "display_name": "Greek Salad",
+  "cuisine": "Greek",
+  "category": "salad",
+  "role": "salad",
+  "ingredients": [
+   "tomato",
+   "cucumber",
+   "feta",
+   "olives"
+  ],
+  "description": "Tomato, cucumber, onion, olives and feta with olive oil.",
+  "related": [
+   "caprese_salad",
+   "beet_salad",
+   "caesar_salad",
+   "seaweed_salad"
+  ],
+  "classifiable": true
+ },
+ "grilled_cheese_sandwich": {
+  "display_name": "Grilled Cheese Sandwich",
+  "cuisine": "American",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "bread",
+   "cheese",
+   "butter"
+  ],
+  "description": "Cheese melted between slices of buttered, griddled bread.",
+  "related": [
+   "croque_madame",
+   "club_sandwich",
+   "chicken_quesadilla",
+   "hamburger"
+  ],
+  "classifiable": true
+ },
+ "grilled_salmon": {
+  "display_name": "Grilled Salmon",
+  "cuisine": "International",
+  "category": "cooked_seafood",
+  "role": "main",
+  "ingredients": [
+   "salmon",
+   "olive oil",
+   "lemon"
+  ],
+  "description": "A grilled salmon fillet, naturally rich in protein.",
+  "related": [
+   "sashimi",
+   "scallops",
+   "mussels",
+   "steak"
+  ],
+  "classifiable": true
+ },
+ "guacamole": {
+  "display_name": "Guacamole",
+  "cuisine": "Mexican",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "avocado",
+   "lime",
+   "onion",
+   "coriander"
+  ],
+  "description": "Mashed avocado with lime, onion, chili and coriander.",
+  "related": [
+   "hummus",
+   "nachos",
+   "bruschetta",
+   "edamame"
+  ],
+  "classifiable": true
+ },
+ "gyoza": {
+  "display_name": "Gyoza",
+  "cuisine": "Japanese",
+  "category": "dumpling",
+  "role": "starter",
+  "ingredients": [
+   "dough wrapper",
+   "pork",
+   "cabbage",
+   "garlic"
+  ],
+  "description": "Japanese pan-fried dumplings with a crisp base.",
+  "related": [
+   "dumplings",
+   "takoyaki",
+   "spring_rolls",
+   "ravioli"
+  ],
+  "classifiable": true
+ },
+ "hamburger": {
+  "display_name": "Hamburger",
+  "cuisine": "American",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "bun",
+   "beef patty",
+   "lettuce",
+   "tomato"
+  ],
+  "description": "A ground beef patty served in a bun.",
+  "related": [
+   "hot_dog",
+   "club_sandwich",
+   "pulled_pork_sandwich",
+   "grilled_cheese_sandwich"
+  ],
+  "classifiable": true
+ },
+ "hot_and_sour_soup": {
+  "display_name": "Hot and Sour Soup",
+  "cuisine": "Chinese",
+  "category": "soup",
+  "role": "soup",
+  "ingredients": [
+   "tofu",
+   "mushrooms",
+   "vinegar",
+   "pepper"
+  ],
+  "description": "A peppery, tangy Chinese soup with tofu and mushrooms.",
+  "related": [
+   "miso_soup",
+   "pho",
+   "french_onion_soup",
+   "ramen"
+  ],
+  "classifiable": true
+ },
+ "hot_dog": {
+  "display_name": "Hot Dog",
+  "cuisine": "American",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "sausage",
+   "bun",
+   "mustard"
+  ],
+  "description": "A grilled or steamed sausage served in a soft bun.",
+  "related": [
+   "hamburger",
+   "pulled_pork_sandwich",
+   "club_sandwich",
+   "nachos"
+  ],
+  "classifiable": true
+ },
+ "huevos_rancheros": {
+  "display_name": "Huevos Rancheros",
+  "cuisine": "Mexican",
+  "category": "egg_dish",
+  "role": "breakfast",
+  "ingredients": [
+   "fried eggs",
+   "tortilla",
+   "salsa",
+   "beans"
+  ],
+  "description": "Fried eggs on tortillas with tomato-chili salsa and beans.",
+  "related": [
+   "breakfast_burrito",
+   "eggs_benedict",
+   "omelette",
+   "tacos"
+  ],
+  "classifiable": true
+ },
+ "hummus": {
+  "display_name": "Hummus",
+  "cuisine": "Middle Eastern",
+  "category": "appetizer",
+  "role": "starter",
+  "ingredients": [
+   "chickpeas",
+   "tahini",
+   "lemon",
+   "garlic"
+  ],
+  "description": "A smooth dip of chickpeas, tahini, lemon and garlic.",
+  "related": [
+   "guacamole",
+   "falafel",
+   "edamame",
+   "bruschetta"
+  ],
+  "classifiable": true
+ },
+ "ice_cream": {
+  "display_name": "Ice Cream",
+  "cuisine": "International",
+  "category": "frozen_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "milk",
+   "cream",
+   "sugar"
+  ],
+  "description": "A churned frozen dessert of milk, cream and sugar.",
+  "related": [
+   "frozen_yogurt",
+   "kulfi",
+   "tiramisu",
+   "panna_cotta"
+  ],
+  "classifiable": true
+ },
+ "lasagna": {
+  "display_name": "Lasagna",
+  "cuisine": "Italian",
+  "category": "pasta",
+  "role": "main",
+  "ingredients": [
+   "pasta sheets",
+   "meat sauce",
+   "bechamel",
+   "cheese"
+  ],
+  "description": "Layers of pasta, sauce and cheese baked together.",
+  "related": [
+   "spaghetti_bolognese",
+   "ravioli",
+   "macaroni_and_cheese",
+   "gnocchi"
+  ],
+  "classifiable": true
+ },
+ "lobster_bisque": {
+  "display_name": "Lobster Bisque",
+  "cuisine": "French",
+  "category": "soup",
+  "role": "soup",
+  "ingredients": [
+   "lobster",
+   "cream",
+   "brandy",
+   "tomato"
+  ],
+  "description": "A smooth, creamy soup made from lobster stock.",
+  "related": [
+   "clam_chowder",
+   "french_onion_soup",
+   "miso_soup"
+  ],
+  "classifiable": true
+ },
+ "lobster_roll_sandwich": {
+  "display_name": "Lobster Roll",
+  "cuisine": "American",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "lobster",
+   "bun",
+   "butter or mayo"
+  ],
+  "description": "Lobster meat served in a toasted split-top roll.",
+  "related": [
+   "crab_cakes",
+   "club_sandwich",
+   "hamburger",
+   "hot_dog"
+  ],
+  "classifiable": true
+ },
+ "macaroni_and_cheese": {
+  "display_name": "Macaroni and Cheese",
+  "cuisine": "American",
+  "category": "pasta",
+  "role": "main",
+  "ingredients": [
+   "macaroni",
+   "cheese",
+   "milk",
+   "butter"
+  ],
+  "description": "Elbow pasta in a creamy cheese sauce.",
+  "related": [
+   "lasagna",
+   "spaghetti_carbonara",
+   "gnocchi",
+   "grilled_cheese_sandwich"
+  ],
+  "classifiable": true
+ },
+ "macarons": {
+  "display_name": "Macarons",
+  "cuisine": "French",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "almond flour",
+   "sugar",
+   "egg white",
+   "ganache"
+  ],
+  "description": "Delicate almond meringue sandwiches with a creamy filling.",
+  "related": [
+   "cup_cakes",
+   "cannoli",
+   "chocolate_mousse"
+  ],
+  "classifiable": true
+ },
+ "miso_soup": {
+  "display_name": "Miso Soup",
+  "cuisine": "Japanese",
+  "category": "soup",
+  "role": "soup",
+  "ingredients": [
+   "miso",
+   "dashi",
+   "tofu",
+   "seaweed"
+  ],
+  "description": "A light Japanese broth made from fermented soybean paste.",
+  "related": [
+   "hot_and_sour_soup",
+   "pho",
+   "ramen",
+   "edamame"
+  ],
+  "classifiable": true
+ },
+ "mussels": {
+  "display_name": "Mussels",
+  "cuisine": "French",
+  "category": "cooked_seafood",
+  "role": "starter",
+  "ingredients": [
+   "mussels",
+   "white wine",
+   "garlic"
+  ],
+  "description": "Steamed mussels, often in a garlic and wine broth.",
+  "related": [
+   "scallops",
+   "oysters",
+   "escargots",
+   "crab_cakes"
+  ],
+  "classifiable": true
+ },
+ "nachos": {
+  "display_name": "Nachos",
+  "cuisine": "Mexican",
+  "category": "mexican",
+  "role": "snack",
+  "ingredients": [
+   "tortilla chips",
+   "cheese",
+   "salsa",
+   "beans"
+  ],
+  "description": "Crisp tortilla chips topped with melted cheese and toppings.",
+  "related": [
+   "tacos",
+   "chicken_quesadilla",
+   "guacamole",
+   "french_fries"
+  ],
+  "classifiable": true
+ },
+ "omelette": {
+  "display_name": "Omelette",
+  "cuisine": "French",
+  "category": "egg_dish",
+  "role": "breakfast",
+  "ingredients": [
+   "eggs",
+   "butter",
+   "cheese",
+   "herbs"
+  ],
+  "description": "Beaten eggs cooked flat and folded over a filling.",
+  "related": [
+   "eggs_benedict",
+   "huevos_rancheros",
+   "breakfast_burrito",
+   "deviled_eggs"
+  ],
+  "classifiable": true
+ },
+ "onion_rings": {
+  "display_name": "Onion Rings",
+  "cuisine": "American",
+  "category": "fried_snack",
+  "role": "side",
+  "ingredients": [
+   "onion",
+   "batter",
+   "oil"
+  ],
+  "description": "Battered onion slices deep-fried until golden.",
+  "related": [
+   "french_fries",
+   "fried_calamari",
+   "pakora",
+   "chicken_wings"
+  ],
+  "classifiable": true
+ },
+ "oysters": {
+  "display_name": "Oysters",
+  "cuisine": "International",
+  "category": "raw_seafood",
+  "role": "starter",
+  "ingredients": [
+   "oysters",
+   "lemon"
+  ],
+  "description": "Shellfish served raw on ice or cooked.",
+  "related": [
+   "ceviche",
+   "scallops",
+   "mussels",
+   "sashimi"
+  ],
+  "classifiable": true
+ },
+ "pad_thai": {
+  "display_name": "Pad Thai",
+  "cuisine": "Thai",
+  "category": "noodle_dish",
+  "role": "main",
+  "ingredients": [
+   "rice noodles",
+   "egg",
+   "peanuts",
+   "tamarind"
+  ],
+  "description": "Stir-fried rice noodles with egg, peanuts and tamarind sauce.",
+  "related": [
+   "fried_rice",
+   "ramen",
+   "pho",
+   "bibimbap"
+  ],
+  "classifiable": true
+ },
+ "paella": {
+  "display_name": "Paella",
+  "cuisine": "Spanish",
+  "category": "rice_dish",
+  "role": "main",
+  "ingredients": [
+   "rice",
+   "saffron",
+   "seafood",
+   "vegetables"
+  ],
+  "description": "Saffron rice cooked with seafood, meat and vegetables.",
+  "related": [
+   "risotto",
+   "fried_rice",
+   "chicken_biryani",
+   "bibimbap"
+  ],
+  "classifiable": true
+ },
+ "pancakes": {
+  "display_name": "Pancakes",
+  "cuisine": "American",
+  "category": "breakfast_griddle",
+  "role": "breakfast",
+  "ingredients": [
+   "flour",
+   "milk",
+   "egg",
+   "syrup"
+  ],
+  "description": "Soft griddled batter cakes, usually stacked.",
+  "related": [
+   "waffles",
+   "french_toast",
+   "uttapam",
+   "dosa"
+  ],
+  "classifiable": true
+ },
+ "panna_cotta": {
+  "display_name": "Panna Cotta",
+  "cuisine": "Italian",
+  "category": "custard_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "cream",
+   "sugar",
+   "gelatin"
+  ],
+  "description": "A lightly set, chilled Italian cream dessert.",
+  "related": [
+   "creme_brulee",
+   "chocolate_mousse",
+   "kheer",
+   "tiramisu"
+  ],
+  "classifiable": true
+ },
+ "peking_duck": {
+  "display_name": "Peking Duck",
+  "cuisine": "Chinese",
+  "category": "poultry",
+  "role": "main",
+  "ingredients": [
+   "roast duck",
+   "pancakes",
+   "hoisin",
+   "scallion"
+  ],
+  "description": "Crisp-skinned roast duck served with thin pancakes and hoisin.",
+  "related": [
+   "chicken_wings",
+   "tandoori_chicken",
+   "pork_chop"
+  ],
+  "classifiable": true
+ },
+ "pho": {
+  "display_name": "Pho",
+  "cuisine": "Vietnamese",
+  "category": "soup",
+  "role": "soup",
+  "ingredients": [
+   "rice noodles",
+   "beef broth",
+   "herbs"
+  ],
+  "description": "Vietnamese noodle soup in an aromatic beef or chicken broth.",
+  "related": [
+   "ramen",
+   "miso_soup",
+   "hot_and_sour_soup",
+   "pad_thai"
+  ],
+  "classifiable": true
+ },
+ "pizza": {
+  "display_name": "Pizza",
+  "cuisine": "Italian",
+  "category": "pizza",
+  "role": "main",
+  "ingredients": [
+   "dough",
+   "tomato sauce",
+   "mozzarella"
+  ],
+  "description": "Flatbread baked with tomato sauce and cheese.",
+  "related": [
+   "garlic_bread",
+   "lasagna",
+   "naan",
+   "grilled_cheese_sandwich"
+  ],
+  "classifiable": true
+ },
+ "pork_chop": {
+  "display_name": "Pork Chop",
+  "cuisine": "American",
+  "category": "grilled_meat",
+  "role": "main",
+  "ingredients": [
+   "pork loin",
+   "herbs"
+  ],
+  "description": "A cut of pork from the loin, grilled or pan-seared.",
+  "related": [
+   "steak",
+   "baby_back_ribs",
+   "filet_mignon",
+   "prime_rib"
+  ],
+  "classifiable": true
+ },
+ "poutine": {
+  "display_name": "Poutine",
+  "cuisine": "Canadian",
+  "category": "fried_snack",
+  "role": "main",
+  "ingredients": [
+   "french fries",
+   "cheese curds",
+   "gravy"
+  ],
+  "description": "Fries topped with cheese curds and hot gravy.",
+  "related": [
+   "french_fries",
+   "nachos",
+   "onion_rings"
+  ],
+  "classifiable": true
+ },
+ "prime_rib": {
+  "display_name": "Prime Rib",
+  "cuisine": "American",
+  "category": "grilled_meat",
+  "role": "main",
+  "ingredients": [
+   "beef rib roast",
+   "herbs"
+  ],
+  "description": "Slow-roasted beef rib cut.",
+  "related": [
+   "steak",
+   "filet_mignon",
+   "pork_chop",
+   "baby_back_ribs"
+  ],
+  "classifiable": true
+ },
+ "pulled_pork_sandwich": {
+  "display_name": "Pulled Pork Sandwich",
+  "cuisine": "American",
+  "category": "sandwich",
+  "role": "main",
+  "ingredients": [
+   "pulled pork",
+   "bun",
+   "barbecue sauce",
+   "slaw"
+  ],
+  "description": "Slow-cooked shredded pork piled on a bun.",
+  "related": [
+   "hamburger",
+   "hot_dog",
+   "baby_back_ribs",
+   "club_sandwich"
+  ],
+  "classifiable": true
+ },
+ "ramen": {
+  "display_name": "Ramen",
+  "cuisine": "Japanese",
+  "category": "noodle_dish",
+  "role": "soup",
+  "ingredients": [
+   "wheat noodles",
+   "broth",
+   "egg",
+   "pork"
+  ],
+  "description": "Japanese wheat noodles in a savory broth with toppings.",
+  "related": [
+   "pho",
+   "miso_soup",
+   "pad_thai",
+   "hot_and_sour_soup"
+  ],
+  "classifiable": true
+ },
+ "ravioli": {
+  "display_name": "Ravioli",
+  "cuisine": "Italian",
+  "category": "pasta",
+  "role": "main",
+  "ingredients": [
+   "pasta",
+   "ricotta",
+   "spinach"
+  ],
+  "description": "Stuffed pasta squares served with sauce.",
+  "related": [
+   "gnocchi",
+   "lasagna",
+   "dumplings",
+   "spaghetti_bolognese"
+  ],
+  "classifiable": true
+ },
+ "red_velvet_cake": {
+  "display_name": "Red Velvet Cake",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "flour",
+   "cocoa",
+   "buttermilk",
+   "cream cheese"
+  ],
+  "description": "A mildly cocoa-flavored red sponge with cream cheese frosting.",
+  "related": [
+   "chocolate_cake",
+   "carrot_cake",
+   "cup_cakes",
+   "cheesecake"
+  ],
+  "classifiable": true
+ },
+ "risotto": {
+  "display_name": "Risotto",
+  "cuisine": "Italian",
+  "category": "rice_dish",
+  "role": "main",
+  "ingredients": [
+   "arborio rice",
+   "broth",
+   "parmesan"
+  ],
+  "description": "Creamy Italian rice slowly cooked in broth.",
+  "related": [
+   "paella",
+   "fried_rice",
+   "gnocchi",
+   "veg_pulao"
+  ],
+  "classifiable": true
+ },
+ "samosa": {
+  "display_name": "Samosa",
+  "cuisine": "Indian",
+  "category": "fried_snack",
+  "role": "snack",
+  "ingredients": [
+   "pastry",
+   "spiced potato",
+   "peas"
+  ],
+  "description": "A crisp, triangular pastry stuffed with spiced potato and peas.",
+  "related": [
+   "pakora",
+   "kachori",
+   "aloo_tikki",
+   "spring_rolls",
+   "falafel"
+  ],
+  "classifiable": true
+ },
+ "sashimi": {
+  "display_name": "Sashimi",
+  "cuisine": "Japanese",
+  "category": "raw_seafood",
+  "role": "starter",
+  "ingredients": [
+   "raw fish"
+  ],
+  "description": "Thin slices of fresh raw fish served without rice.",
+  "related": [
+   "sushi",
+   "tuna_tartare",
+   "ceviche",
+   "oysters"
+  ],
+  "classifiable": true
+ },
+ "scallops": {
+  "display_name": "Scallops",
+  "cuisine": "International",
+  "category": "cooked_seafood",
+  "role": "main",
+  "ingredients": [
+   "sea scallops",
+   "butter"
+  ],
+  "description": "Seared sea scallops, tender and lightly sweet.",
+  "related": [
+   "mussels",
+   "oysters",
+   "grilled_salmon",
+   "crab_cakes"
+  ],
+  "classifiable": true
+ },
+ "seaweed_salad": {
+  "display_name": "Seaweed Salad",
+  "cuisine": "Japanese",
+  "category": "salad",
+  "role": "salad",
+  "ingredients": [
+   "wakame",
+   "sesame",
+   "vinegar"
+  ],
+  "description": "Marinated seaweed with sesame dressing.",
+  "related": [
+   "edamame",
+   "greek_salad",
+   "beet_salad",
+   "miso_soup"
+  ],
+  "classifiable": true
+ },
+ "shrimp_and_grits": {
+  "display_name": "Shrimp and Grits",
+  "cuisine": "American",
+  "category": "cooked_seafood",
+  "role": "main",
+  "ingredients": [
+   "shrimp",
+   "corn grits",
+   "bacon"
+  ],
+  "description": "Sautéed shrimp over creamy stone-ground grits.",
+  "related": [
+   "risotto",
+   "mussels",
+   "crab_cakes",
+   "paella"
+  ],
+  "classifiable": true
+ },
+ "spaghetti_bolognese": {
+  "display_name": "Spaghetti Bolognese",
+  "cuisine": "Italian",
+  "category": "pasta",
+  "role": "main",
+  "ingredients": [
+   "spaghetti",
+   "beef",
+   "tomato",
+   "onion"
+  ],
+  "description": "Spaghetti with a slow-cooked meat and tomato sauce.",
+  "related": [
+   "lasagna",
+   "spaghetti_carbonara",
+   "ravioli",
+   "gnocchi"
+  ],
+  "classifiable": true
+ },
+ "spaghetti_carbonara": {
+  "display_name": "Spaghetti Carbonara",
+  "cuisine": "Italian",
+  "category": "pasta",
+  "role": "main",
+  "ingredients": [
+   "spaghetti",
+   "egg",
+   "pecorino",
+   "guanciale"
+  ],
+  "description": "Spaghetti in a sauce of egg, cheese and cured pork.",
+  "related": [
+   "spaghetti_bolognese",
+   "macaroni_and_cheese",
+   "gnocchi",
+   "lasagna"
+  ],
+  "classifiable": true
+ },
+ "spring_rolls": {
+  "display_name": "Spring Rolls",
+  "cuisine": "Chinese",
+  "category": "fried_snack",
+  "role": "starter",
+  "ingredients": [
+   "wrapper",
+   "vegetables",
+   "glass noodles"
+  ],
+  "description": "Crisp rolls filled with vegetables, served with dipping sauce.",
+  "related": [
+   "samosa",
+   "gyoza",
+   "dumplings",
+   "pakora"
+  ],
+  "classifiable": true
+ },
+ "steak": {
+  "display_name": "Steak",
+  "cuisine": "American",
+  "category": "grilled_meat",
+  "role": "main",
+  "ingredients": [
+   "beef",
+   "salt",
+   "pepper"
+  ],
+  "description": "A grilled or pan-seared cut of beef.",
+  "related": [
+   "filet_mignon",
+   "prime_rib",
+   "pork_chop",
+   "baby_back_ribs"
+  ],
+  "classifiable": true
+ },
+ "strawberry_shortcake": {
+  "display_name": "Strawberry Shortcake",
+  "cuisine": "American",
+  "category": "baked_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "biscuit",
+   "strawberry",
+   "whipped cream"
+  ],
+  "description": "Biscuit or sponge layered with strawberries and cream.",
+  "related": [
+   "cheesecake",
+   "apple_pie",
+   "red_velvet_cake",
+   "panna_cotta"
+  ],
+  "classifiable": true
+ },
+ "sushi": {
+  "display_name": "Sushi",
+  "cuisine": "Japanese",
+  "category": "raw_seafood",
+  "role": "main",
+  "ingredients": [
+   "vinegared rice",
+   "fish",
+   "nori"
+  ],
+  "description": "Vinegared rice paired with fish, vegetables or egg.",
+  "related": [
+   "sashimi",
+   "bibimbap",
+   "tuna_tartare",
+   "seaweed_salad"
+  ],
+  "classifiable": true
+ },
+ "tacos": {
+  "display_name": "Tacos",
+  "cuisine": "Mexican",
+  "category": "mexican",
+  "role": "main",
+  "ingredients": [
+   "tortilla",
+   "meat",
+   "salsa",
+   "onion"
+  ],
+  "description": "Folded tortillas filled with meat, vegetables and salsa.",
+  "related": [
+   "chicken_quesadilla",
+   "nachos",
+   "breakfast_burrito",
+   "huevos_rancheros"
+  ],
+  "classifiable": true
+ },
+ "takoyaki": {
+  "display_name": "Takoyaki",
+  "cuisine": "Japanese",
+  "category": "fried_snack",
+  "role": "snack",
+  "ingredients": [
+   "octopus",
+   "batter",
+   "bonito flakes"
+  ],
+  "description": "Ball-shaped Japanese snack with octopus inside.",
+  "related": [
+   "gyoza",
+   "dumplings",
+   "fried_calamari",
+   "spring_rolls"
+  ],
+  "classifiable": true
+ },
+ "tiramisu": {
+  "display_name": "Tiramisu",
+  "cuisine": "Italian",
+  "category": "custard_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "mascarpone",
+   "espresso",
+   "ladyfingers",
+   "cocoa"
+  ],
+  "description": "Coffee-soaked ladyfingers layered with mascarpone cream.",
+  "related": [
+   "cheesecake",
+   "panna_cotta",
+   "chocolate_mousse",
+   "cannoli"
+  ],
+  "classifiable": true
+ },
+ "tuna_tartare": {
+  "display_name": "Tuna Tartare",
+  "cuisine": "International",
+  "category": "raw_seafood",
+  "role": "starter",
+  "ingredients": [
+   "raw tuna",
+   "avocado",
+   "sesame",
+   "soy"
+  ],
+  "description": "Diced raw tuna with a light dressing.",
+  "related": [
+   "sashimi",
+   "ceviche",
+   "beef_tartare",
+   "sushi"
+  ],
+  "classifiable": true
+ },
+ "waffles": {
+  "display_name": "Waffles",
+  "cuisine": "Belgian",
+  "category": "breakfast_griddle",
+  "role": "breakfast",
+  "ingredients": [
+   "flour",
+   "egg",
+   "milk",
+   "butter"
+  ],
+  "description": "Crisp, gridded batter cakes with deep pockets.",
+  "related": [
+   "pancakes",
+   "french_toast",
+   "churros",
+   "donuts"
+  ],
+  "classifiable": true
+ },
+ "dosa": {
+  "display_name": "Dosa",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "rice",
+   "urad dal"
+  ],
+  "description": "A thin, crisp fermented rice-and-lentil crepe from South India.",
+  "related": [
+   "idli",
+   "uttapam",
+   "rava_dosa",
+   "masala_dosa",
+   "appam"
+  ],
+  "classifiable": false
+ },
+ "masala_dosa": {
+  "display_name": "Masala Dosa",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "rice",
+   "urad dal",
+   "potato filling"
+  ],
+  "description": "A crisp dosa filled with spiced potato.",
+  "related": [
+   "dosa",
+   "uttapam",
+   "rava_dosa",
+   "idli"
+  ],
+  "classifiable": false
+ },
+ "rava_dosa": {
+  "display_name": "Rava Dosa",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "semolina",
+   "rice flour",
+   "onion"
+  ],
+  "description": "A lacy, crisp crepe made from semolina and rice flour.",
+  "related": [
+   "dosa",
+   "uttapam",
+   "masala_dosa",
+   "upma"
+  ],
+  "classifiable": false
+ },
+ "uttapam": {
+  "display_name": "Uttapam",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "rice",
+   "urad dal",
+   "onion",
+   "tomato"
+  ],
+  "description": "A thick, soft savory pancake topped with vegetables.",
+  "related": [
+   "dosa",
+   "idli",
+   "pancakes",
+   "appam"
+  ],
+  "classifiable": false
+ },
+ "idli": {
+  "display_name": "Idli",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "rice",
+   "urad dal"
+  ],
+  "description": "Soft steamed cakes of fermented rice and lentil batter.",
+  "related": [
+   "dosa",
+   "uttapam",
+   "upma",
+   "dhokla",
+   "appam"
+  ],
+  "classifiable": false
+ },
+ "appam": {
+  "display_name": "Appam",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "rice",
+   "coconut",
+   "yeast"
+  ],
+  "description": "A lacy-edged rice-and-coconut pancake from Kerala.",
+  "related": [
+   "dosa",
+   "idli",
+   "uttapam"
+  ],
+  "classifiable": false
+ },
+ "medu_vada": {
+  "display_name": "Medu Vada",
+  "cuisine": "Indian",
+  "category": "fried_snack",
+  "role": "snack",
+  "ingredients": [
+   "urad dal",
+   "pepper",
+   "curry leaves"
+  ],
+  "description": "Crisp, ring-shaped fritters made from urad dal.",
+  "related": [
+   "samosa",
+   "pakora",
+   "falafel",
+   "kachori",
+   "idli"
+  ],
+  "classifiable": false
+ },
+ "chicken_biryani": {
+  "display_name": "Chicken Biryani",
+  "cuisine": "Indian",
+  "category": "rice_dish",
+  "role": "main",
+  "ingredients": [
+   "basmati rice",
+   "chicken",
+   "saffron",
+   "spices"
+  ],
+  "description": "Layered, fragrant rice cooked with spiced chicken.",
+  "related": [
+   "veg_pulao",
+   "fried_rice",
+   "paella",
+   "butter_chicken",
+   "chicken_curry"
+  ],
+  "classifiable": false
+ },
+ "veg_pulao": {
+  "display_name": "Vegetable Pulao",
+  "cuisine": "Indian",
+  "category": "rice_dish",
+  "role": "main",
+  "ingredients": [
+   "basmati rice",
+   "vegetables",
+   "whole spices"
+  ],
+  "description": "Mildly spiced rice cooked with vegetables.",
+  "related": [
+   "chicken_biryani",
+   "fried_rice",
+   "risotto",
+   "poha"
+  ],
+  "classifiable": false
+ },
+ "paneer_butter_masala": {
+  "display_name": "Paneer Butter Masala",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "paneer",
+   "tomato",
+   "butter",
+   "cream"
+  ],
+  "description": "Paneer cubes in a creamy tomato-butter gravy.",
+  "related": [
+   "palak_paneer",
+   "paneer_tikka",
+   "butter_chicken",
+   "dal_tadka",
+   "chole"
+  ],
+  "classifiable": false
+ },
+ "palak_paneer": {
+  "display_name": "Palak Paneer",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "paneer",
+   "spinach",
+   "onion",
+   "spices"
+  ],
+  "description": "Paneer in a smooth spiced spinach gravy.",
+  "related": [
+   "paneer_butter_masala",
+   "paneer_tikka",
+   "dal_tadka",
+   "chole"
+  ],
+  "classifiable": false
+ },
+ "paneer_tikka": {
+  "display_name": "Paneer Tikka",
+  "cuisine": "Indian",
+  "category": "tandoor",
+  "role": "starter",
+  "ingredients": [
+   "paneer",
+   "yogurt",
+   "spices",
+   "peppers"
+  ],
+  "description": "Marinated paneer cubes grilled in a tandoor.",
+  "related": [
+   "tandoori_chicken",
+   "paneer_butter_masala",
+   "palak_paneer"
+  ],
+  "classifiable": false
+ },
+ "butter_chicken": {
+  "display_name": "Butter Chicken",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "chicken",
+   "tomato",
+   "butter",
+   "cream"
+  ],
+  "description": "Tandoori chicken in a mild, creamy tomato gravy.",
+  "related": [
+   "chicken_curry",
+   "paneer_butter_masala",
+   "tandoori_chicken",
+   "chicken_biryani"
+  ],
+  "classifiable": false
+ },
+ "tandoori_chicken": {
+  "display_name": "Tandoori Chicken",
+  "cuisine": "Indian",
+  "category": "tandoor",
+  "role": "main",
+  "ingredients": [
+   "chicken",
+   "yogurt",
+   "spices"
+  ],
+  "description": "Yogurt-marinated chicken roasted at high heat.",
+  "related": [
+   "butter_chicken",
+   "chicken_curry",
+   "paneer_tikka",
+   "chicken_wings"
+  ],
+  "classifiable": false
+ },
+ "dal_tadka": {
+  "display_name": "Dal Tadka",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "lentils",
+   "garlic",
+   "cumin",
+   "ghee"
+  ],
+  "description": "Cooked lentils finished with a tempering of spices.",
+  "related": [
+   "chole",
+   "rajma",
+   "palak_paneer",
+   "chicken_curry"
+  ],
+  "classifiable": false
+ },
+ "chole": {
+  "display_name": "Chole",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "chickpeas",
+   "onion",
+   "tomato",
+   "spices"
+  ],
+  "description": "Chickpeas simmered in a tangy, spiced gravy.",
+  "related": [
+   "rajma",
+   "dal_tadka",
+   "paneer_butter_masala",
+   "hummus"
+  ],
+  "classifiable": false
+ },
+ "rajma": {
+  "display_name": "Rajma",
+  "cuisine": "Indian",
+  "category": "curry",
+  "role": "main",
+  "ingredients": [
+   "kidney beans",
+   "onion",
+   "tomato",
+   "spices"
+  ],
+  "description": "Kidney beans in a thick spiced tomato gravy.",
+  "related": [
+   "chole",
+   "dal_tadka",
+   "palak_paneer"
+  ],
+  "classifiable": false
+ },
+ "pav_bhaji": {
+  "display_name": "Pav Bhaji",
+  "cuisine": "Indian",
+  "category": "street_food",
+  "role": "main",
+  "ingredients": [
+   "mixed vegetables",
+   "butter",
+   "pav buns"
+  ],
+  "description": "Buttery spiced vegetable mash served with soft bread rolls.",
+  "related": [
+   "vada_pav",
+   "pani_puri",
+   "aloo_tikki",
+   "hamburger"
+  ],
+  "classifiable": false
+ },
+ "pani_puri": {
+  "display_name": "Pani Puri",
+  "cuisine": "Indian",
+  "category": "street_food",
+  "role": "snack",
+  "ingredients": [
+   "puri",
+   "spiced water",
+   "chickpeas",
+   "potato"
+  ],
+  "description": "Crisp hollow shells filled with spiced water and potato.",
+  "related": [
+   "aloo_tikki",
+   "pav_bhaji",
+   "samosa",
+   "kachori"
+  ],
+  "classifiable": false
+ },
+ "aloo_tikki": {
+  "display_name": "Aloo Tikki",
+  "cuisine": "Indian",
+  "category": "street_food",
+  "role": "snack",
+  "ingredients": [
+   "potato",
+   "spices",
+   "peas"
+  ],
+  "description": "Pan-fried spiced potato patties.",
+  "related": [
+   "samosa",
+   "pakora",
+   "kachori",
+   "pani_puri",
+   "falafel"
+  ],
+  "classifiable": false
+ },
+ "pakora": {
+  "display_name": "Pakora",
+  "cuisine": "Indian",
+  "category": "fried_snack",
+  "role": "snack",
+  "ingredients": [
+   "gram flour",
+   "onion",
+   "spices"
+  ],
+  "description": "Vegetable fritters in a spiced gram flour batter.",
+  "related": [
+   "samosa",
+   "kachori",
+   "onion_rings",
+   "medu_vada",
+   "aloo_tikki"
+  ],
+  "classifiable": false
+ },
+ "kachori": {
+  "display_name": "Kachori",
+  "cuisine": "Indian",
+  "category": "fried_snack",
+  "role": "snack",
+  "ingredients": [
+   "flour",
+   "lentil filling",
+   "spices"
+  ],
+  "description": "A round, flaky fried pastry with spiced lentil filling.",
+  "related": [
+   "samosa",
+   "pakora",
+   "aloo_tikki",
+   "medu_vada"
+  ],
+  "classifiable": false
+ },
+ "dhokla": {
+  "display_name": "Dhokla",
+  "cuisine": "Indian",
+  "category": "street_food",
+  "role": "snack",
+  "ingredients": [
+   "gram flour",
+   "yogurt",
+   "mustard seeds"
+  ],
+  "description": "A soft, steamed savory cake from Gujarat.",
+  "related": [
+   "idli",
+   "upma",
+   "poha",
+   "pakora"
+  ],
+  "classifiable": false
+ },
+ "vada_pav": {
+  "display_name": "Vada Pav",
+  "cuisine": "Indian",
+  "category": "street_food",
+  "role": "snack",
+  "ingredients": [
+   "potato fritter",
+   "bun",
+   "chutney"
+  ],
+  "description": "A spiced potato fritter in a bun.",
+  "related": [
+   "pav_bhaji",
+   "aloo_tikki",
+   "samosa",
+   "hamburger"
+  ],
+  "classifiable": false
+ },
+ "gulab_jamun": {
+  "display_name": "Gulab Jamun",
+  "cuisine": "Indian",
+  "category": "indian_sweet",
+  "role": "dessert",
+  "ingredients": [
+   "milk solids",
+   "sugar syrup",
+   "cardamom"
+  ],
+  "description": "Soft milk-solid dumplings soaked in rose-cardamom syrup.",
+  "related": [
+   "rasgulla",
+   "jalebi",
+   "besan_ladoo",
+   "kheer",
+   "baklava"
+  ],
+  "classifiable": false
+ },
+ "jalebi": {
+  "display_name": "Jalebi",
+  "cuisine": "Indian",
+  "category": "indian_sweet",
+  "role": "dessert",
+  "ingredients": [
+   "flour",
+   "sugar syrup",
+   "saffron"
+  ],
+  "description": "Crisp, spiral-shaped fried batter soaked in sugar syrup.",
+  "related": [
+   "gulab_jamun",
+   "besan_ladoo",
+   "rasgulla",
+   "churros",
+   "beignets"
+  ],
+  "classifiable": false
+ },
+ "besan_ladoo": {
+  "display_name": "Besan Ladoo",
+  "cuisine": "Indian",
+  "category": "indian_sweet",
+  "role": "dessert",
+  "ingredients": [
+   "gram flour",
+   "ghee",
+   "sugar"
+  ],
+  "description": "Round sweet balls of roasted gram flour, ghee and sugar.",
+  "related": [
+   "gulab_jamun",
+   "jalebi",
+   "rasgulla",
+   "kheer"
+  ],
+  "classifiable": false
+ },
+ "rasgulla": {
+  "display_name": "Rasgulla",
+  "cuisine": "Indian",
+  "category": "indian_sweet",
+  "role": "dessert",
+  "ingredients": [
+   "chhena",
+   "sugar syrup"
+  ],
+  "description": "Spongy cottage-cheese balls in light sugar syrup.",
+  "related": [
+   "gulab_jamun",
+   "jalebi",
+   "kheer",
+   "besan_ladoo"
+  ],
+  "classifiable": false
+ },
+ "kheer": {
+  "display_name": "Kheer",
+  "cuisine": "Indian",
+  "category": "indian_sweet",
+  "role": "dessert",
+  "ingredients": [
+   "rice",
+   "milk",
+   "sugar",
+   "cardamom"
+  ],
+  "description": "Slow-cooked rice pudding with milk and cardamom.",
+  "related": [
+   "rasgulla",
+   "gulab_jamun",
+   "panna_cotta",
+   "bread_pudding"
+  ],
+  "classifiable": false
+ },
+ "kulfi": {
+  "display_name": "Kulfi",
+  "cuisine": "Indian",
+  "category": "frozen_dessert",
+  "role": "dessert",
+  "ingredients": [
+   "milk",
+   "sugar",
+   "pistachio",
+   "cardamom"
+  ],
+  "description": "Dense Indian frozen dessert made from reduced milk.",
+  "related": [
+   "ice_cream",
+   "frozen_yogurt",
+   "kheer"
+  ],
+  "classifiable": false
+ },
+ "roti": {
+  "display_name": "Roti",
+  "cuisine": "Indian",
+  "category": "indian_bread",
+  "role": "side",
+  "ingredients": [
+   "whole wheat flour",
+   "water"
+  ],
+  "description": "Unleavened whole-wheat flatbread.",
+  "related": [
+   "naan",
+   "paratha",
+   "dosa",
+   "garlic_bread"
+  ],
+  "classifiable": false
+ },
+ "naan": {
+  "display_name": "Naan",
+  "cuisine": "Indian",
+  "category": "indian_bread",
+  "role": "side",
+  "ingredients": [
+   "refined flour",
+   "yogurt",
+   "yeast"
+  ],
+  "description": "Soft leavened flatbread baked in a tandoor.",
+  "related": [
+   "roti",
+   "paratha",
+   "garlic_bread",
+   "pizza"
+  ],
+  "classifiable": false
+ },
+ "paratha": {
+  "display_name": "Paratha",
+  "cuisine": "Indian",
+  "category": "indian_bread",
+  "role": "breakfast",
+  "ingredients": [
+   "whole wheat flour",
+   "ghee"
+  ],
+  "description": "Layered, pan-fried flatbread, plain or stuffed.",
+  "related": [
+   "roti",
+   "naan",
+   "garlic_bread",
+   "dosa"
+  ],
+  "classifiable": false
+ },
+ "poha": {
+  "display_name": "Poha",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "flattened rice",
+   "onion",
+   "peanuts",
+   "turmeric"
+  ],
+  "description": "Lightly spiced flattened rice, a popular breakfast.",
+  "related": [
+   "upma",
+   "veg_pulao",
+   "idli"
+  ],
+  "classifiable": false
+ },
+ "upma": {
+  "display_name": "Upma",
+  "cuisine": "Indian",
+  "category": "south_indian",
+  "role": "breakfast",
+  "ingredients": [
+   "semolina",
+   "onion",
+   "mustard seeds"
+  ],
+  "description": "Savory porridge-like dish of roasted semolina.",
+  "related": [
+   "poha",
+   "idli",
+   "rava_dosa"
+  ],
+  "classifiable": false
+ }
+}

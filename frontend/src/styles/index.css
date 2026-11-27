@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream font-sans text-cocoa-dark antialiased; }
+  h1, h2, h3, h4 { @apply font-display text-cocoa-dark; }
+  :focus-visible { outline: 2px solid #66754A; outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: #F2D4B8; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .card { @apply rounded-lg border border-line bg-white; }
+  .card-ivory { @apply rounded-lg border border-line bg-ivory; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-terracotta text-white hover:bg-terracotta-dark; }
+  .btn-secondary { @apply btn border border-olive bg-transparent text-olive-dark hover:bg-olive hover:text-white; }
+  .btn-ghost { @apply btn text-cocoa hover:bg-ivory; }
+  .chip { @apply inline-flex items-center rounded-full border border-line bg-ivory px-2.5 py-0.5 text-xs font-medium text-cocoa; }
+  .section-title { @apply text-2xl font-semibold sm:text-3xl; }
+}
+
+/* Floating decorative foods: slow drift, never interactive, hidden on small screens. */
+.float-food { position: absolute; pointer-events: none; user-select: none; animation: drift 16s ease-in-out infinite; will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  .float-food, .animate-sweep { animation: none !important; }
+  html { scroll-behavior: auto; }
+}
